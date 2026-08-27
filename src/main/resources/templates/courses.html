@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sách Khóa học</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div th:replace="~{fragments :: menu}"></div>
+    <h2>Danh sách khóa học (Bài 8 & 9)</h2>
+    <table>
+        <tr>
+            <th>Mã Môn</th>
+            <th>Tên Môn</th>
+            <th>Số Tín Chỉ</th>
+        </tr>
+        <tr th:each="c: ${courses}">
+            <td th:text="${c.courseCode}"></td>
+            <td th:text="${c.courseName}"></td>
+            <td th:text="${c.credits}"></td>
+        </tr>
+    </table>
+</body>
+</html>

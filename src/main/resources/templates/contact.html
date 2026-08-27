@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Liên hệ</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div th:replace="~{fragments :: menu}"></div>
+    <div class="content-box">
+        <h2>Thông tin liên hệ</h2>
+        <p>Đơn vị: <b th:text="${department}"></b></p>
+        <p>Trường: <span th:text="${university}"></span></p>
+        <p>Email: <a th:href="'mailto:' + ${email}" th:text="${email}"></a></p>
+    </div>
+</body>
+</html>
